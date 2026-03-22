@@ -119,6 +119,9 @@ class SodorTile(
   val masterNode = visibilityNode
   val slaveNode = TLIdentityNode()
 
+  override val bwRegNode = None
+  override val accessNode = None
+
   // Connect node to crossbar switches (bus)
   tlOtherMastersNode := tlMasterXbar.node
   masterNode :=* tlOtherMastersNode
